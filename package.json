@@ -1,0 +1,30 @@
+{
+  "name": "@brad-tipper/service-desk-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TanStack Query hooks for the silverstripe-service-desk API: tickets, contact and feedback.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tickets": "./src/tickets/index.ts",
+    "./contact": "./src/contact/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@brad-tipper/silverstripe-restful-framework-client": "^0.1.0",
+    "@tanstack/react-query": "^5",
+    "react": "*"
+  },
+  "devDependencies": {
+    "@brad-tipper/silverstripe-restful-framework-client": "github:brad-tipper/silverstripe-restful-framework-client#v0.1.0",
+    "@tanstack/react-query": "^5.108.2",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "typescript": "~6.0.3"
+  }
+}
