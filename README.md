@@ -1,3 +1,5 @@
+> **Beta:** this repo is considered beta and should not be used in production.
+
 # service-desk-client
 
 TanStack Query hooks for the [silverstripe-service-desk](https://github.com/brad-tipper/silverstripe-service-desk) API, on top of [silverstripe-restful-framework-client](https://github.com/brad-tipper/silverstripe-restful-framework-client).
